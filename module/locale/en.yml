@@ -1,0 +1,7 @@
+spectator_switch: Spectator Switch
+spectator_group: Spectator mode
+spectator_group_descr: "In the skirmish setup, click the eye button (or press the key) to take yourself out of the game, so up to 8 AIs can play while you watch. Click it again to come back. No restart needed."
+key: Key
+key_tooltip: "The key that switches spectator mode on and off. It only works in the skirmish setup."
+start_on: Start in spectator mode
+start_on_tooltip: "Spectator mode is already on when the game starts."

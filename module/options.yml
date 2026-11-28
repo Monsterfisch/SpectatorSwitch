@@ -1,0 +1,34 @@
+meta:
+  version: 1.0.0
+options:
+- display: GroupBox
+  category: [Spectator Switch]
+  header: '{{spectator_group}}'
+  text: '{{spectator_group_descr}}'
+  hasHeader: true
+  children:
+  - url: spectator-switch.key
+    name: spectator-switch-key
+    text: '{{key}}'
+    tooltip: '{{key_tooltip}}'
+    display: Choice
+    contents:
+      value: S
+      choices:
+      - { name: S, text: S }
+      - { name: P, text: P }
+      - { name: O, text: O }
+      - { name: K, text: K }
+      - { name: J, text: J }
+      - { name: Tab, text: Tab }
+      - { name: F9, text: F9 }
+      - { name: F10, text: F10 }
+      - { name: F11, text: F11 }
+      - { name: F12, text: F12 }
+  - url: spectator-switch.start_on
+    name: spectator-switch-start-on
+    text: '{{start_on}}'
+    tooltip: '{{start_on_tooltip}}'
+    display: Switch
+    contents:
+      value: false

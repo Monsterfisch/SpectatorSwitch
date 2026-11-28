@@ -1,0 +1,9 @@
+name: spectator-switch
+display-name: Spectator Switch
+type: module
+version: 1.0.21
+author: Monsterfish
+meta:
+  version: 1.0.21
+dependencies:
+  textResourceModifier: ^0.3.0
